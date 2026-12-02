@@ -8,6 +8,12 @@ In the initial comparison, the saved notebook reports annualized volatility of *
 
 The later custom-portfolio comparison uses a shorter window. Compare results within each shared date window.
 
+## Results chart
+
+![Algo 1 and benchmark volatility](charts/verified-summary.svg)
+
+Algo 1 showed higher annualized volatility than the benchmark in this window.
+
 ## How I checked it
 
 I inspected the saved output for each metric and compared the named series within the same output. These figures come from the notebook outputs. The ratio uses annualized mean daily return divided by annualized volatility.
